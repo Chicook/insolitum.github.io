@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "dev": "gulp",
+    "dev": "node init && gulp",
     "prod": "gulp build"
   },
   "author": "Long Do",
